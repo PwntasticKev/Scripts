@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Image directories
+/Users/kevinlee/Desktop/hr_new_images/
+hr_new_images/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+*.svg
+
+# Reports (optional - remove if you want to track reports)
+reports/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local

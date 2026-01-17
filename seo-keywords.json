@@ -1,0 +1,143 @@
+{
+  "businessName": "Honey Rae Aesthetics",
+  "copyright": "© Honey Rae Aesthetics",
+  "defaultKeywords": [
+    "aesthetics",
+    "beauty",
+    "spa",
+    "wellness",
+    "skincare",
+    "honey rae",
+    "luxury spa",
+    "beauty treatments"
+  ],
+  "categories": {
+    "treatments": {
+      "keywords": [
+        "facial treatments",
+        "aesthetic procedures",
+        "skin rejuvenation",
+        "beauty treatments",
+        "spa services",
+        "professional skincare",
+        "facial spa",
+        "anti-aging treatments",
+        "cosmetic treatments",
+        "skin therapy"
+      ],
+      "description": "Professional aesthetic treatments at Honey Rae Aesthetics"
+    },
+    "products": {
+      "keywords": [
+        "skincare products",
+        "beauty products",
+        "professional skincare",
+        "luxury beauty",
+        "spa products",
+        "skin care essentials",
+        "aesthetic products",
+        "premium skincare",
+        "beauty essentials",
+        "cosmetic products"
+      ],
+      "description": "Premium skincare and beauty products from Honey Rae Aesthetics"
+    },
+    "team": {
+      "keywords": [
+        "aestheticians",
+        "beauty experts",
+        "skincare specialists",
+        "spa professionals",
+        "aesthetic team",
+        "licensed estheticians",
+        "beauty consultants",
+        "skincare experts",
+        "spa staff",
+        "professional team"
+      ],
+      "description": "Meet the professional team at Honey Rae Aesthetics"
+    },
+    "results": {
+      "keywords": [
+        "before after",
+        "treatment results",
+        "skin transformation",
+        "aesthetic results",
+        "client testimonials",
+        "spa results",
+        "beauty transformation",
+        "skincare results",
+        "treatment outcomes",
+        "success stories"
+      ],
+      "description": "Real results from treatments at Honey Rae Aesthetics"
+    },
+    "facility": {
+      "keywords": [
+        "spa facility",
+        "luxury spa",
+        "treatment rooms",
+        "aesthetic clinic",
+        "beauty salon",
+        "spa interior",
+        "modern facility",
+        "relaxing environment",
+        "spa ambiance",
+        "clinic tour"
+      ],
+      "description": "Honey Rae Aesthetics luxury spa facility and treatment rooms"
+    },
+    "services": {
+      "keywords": [
+        "spa services",
+        "beauty services",
+        "aesthetic services",
+        "treatment menu",
+        "spa offerings",
+        "skincare services",
+        "beauty menu",
+        "treatment options",
+        "service list",
+        "spa treatments"
+      ],
+      "description": "Complete service menu at Honey Rae Aesthetics"
+    },
+    "specials": {
+      "keywords": [
+        "spa specials",
+        "beauty deals",
+        "treatment packages",
+        "spa promotions",
+        "special offers",
+        "discount packages",
+        "seasonal specials",
+        "beauty packages",
+        "spa deals",
+        "exclusive offers"
+      ],
+      "description": "Special offers and packages at Honey Rae Aesthetics"
+    },
+    "events": {
+      "keywords": [
+        "spa events",
+        "beauty events",
+        "aesthetic workshops",
+        "spa parties",
+        "special events",
+        "beauty workshops",
+        "spa gatherings",
+        "exclusive events",
+        "private events",
+        "event hosting"
+      ],
+      "description": "Events and workshops at Honey Rae Aesthetics"
+    }
+  },
+  "imageNaming": {
+    "separator": "-",
+    "includeBusinessName": true,
+    "lowercase": true,
+    "removeSpaces": true,
+    "maxLength": 60
+  }
+}

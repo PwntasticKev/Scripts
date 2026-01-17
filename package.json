@@ -1,0 +1,30 @@
+{
+  "name": "honey-rae-image-optimizer",
+  "version": "1.0.0",
+  "description": "Image optimization and SEO enhancement for Honey Rae Aesthetics",
+  "main": "optimize-images.js",
+  "scripts": {
+    "compress_images_for_seo": "node optimize-images.js",
+    "compress_images_for_seo:watch": "node optimize-images.js --watch",
+    "compress_images_for_seo:report": "node optimize-images.js --report"
+  },
+  "keywords": [
+    "image-optimization",
+    "seo",
+    "webp",
+    "honey-rae-aesthetics"
+  ],
+  "author": "Honey Rae Aesthetics",
+  "license": "ISC",
+  "dependencies": {
+    "sharp": "^0.33.2",
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "glob": "^10.3.10",
+    "fs-extra": "^11.2.0",
+    "piexifjs": "^1.0.6",
+    "csv-writer": "^1.6.0",
+    "ora": "^5.4.1",
+    "chokidar": "^3.5.3"
+  }
+}
